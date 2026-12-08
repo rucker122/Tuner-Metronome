@@ -1,0 +1,18 @@
+{
+  "name": "Tuner&Metronome",
+  "short_name": "Tuner&Metronome",
+  "description": "極簡手機樂器調音器與精準節拍器",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
